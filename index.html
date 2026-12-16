@@ -10,24 +10,28 @@
 <body id="top">
 <header><div class="wrap">
 <a class="brand" href="#top">VSP</a>
-<nav class="menu" aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav class="menu" aria-label="Main"><a href="#projects">Projects</a><a href="about.html">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main class="wrap">
 <article>
 
 <h1>Vishakh S Patel.</h1>
-<figure id="projects">
+<figure>
 <canvas width="2000" height="800" role="img" aria-label="Rolling Hills — Red sun above layers of stippled blue hills"></canvas>
 <figcaption><span>Rolling Hills</span><button onclick="landscape(1+Math.floor(Math.random()*1000000))">↻ Redraw landscape</button></figcaption>
 </figure>
-<details><summary>How the drawing works</summary><p>Each ridge combines ten waves of different lengths. I vary where each wave begins, then scatter dots below the ridge. The denser the dots, the closer the hill looks. Redraw the landscape to see how the same rules produce a different horizon.</p></details>
 </article>
-<aside>
-<section id="about"><h2>About</h2>
-<p>I’m Vishakh S Patel. This is where I share my projects and the ideas behind them.</p></section>
-<section><h2>About this site</h2>
-<p>I used HTML, CSS and JavaScript with system fonts and a drawing that runs in your browser. The whole site works offline once downloaded.</p>
-<a class="source" href="https://github.com/vishakhspatel/vishakhspatel.github.io">View source on GitHub ↗</a></section>
+<section id="projects">
+<h2>Selected projects</h2>
+<details>
+<summary>Extreme Value Theory</summary>
+<p>How large could a rare event be? Extreme value theory uses observations such as annual flood peaks to estimate how often a river might rise above a given level.</p>
+</details>
+<details>
+<summary>Random Forests</summary>
+<p>A random forest combines predictions from many decision trees. Each tree learns from a sample of the data and considers a random subset of features at each split. For a regression task, the forest averages the trees’ predictions.</p>
+</details>
+</section>
 <section id="contact"><h2>Find me online</h2>
 <nav aria-label="Social profiles">
   <a href="https://github.com/vishakhspatel">GitHub</a>
@@ -37,8 +41,8 @@
   <a href="https://x.com/vishakhspatel">X</a>
   <a href="https://bsky.app/profile/vishakhspatel.bsky.social">Bluesky</a>
 </nav>
-</section></aside>
+</section>
 </main>
-<footer class="wrap"><a href="mailto:vishakhspatel@gmail.com">vishakhspatel@gmail.com ↗</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><a href="mailto:vishakhspatel@gmail.com">vishakhspatel@gmail.com</a><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
