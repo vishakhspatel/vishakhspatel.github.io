@@ -24,3 +24,7 @@ summary:after{content:'+';float:right}
 details[open] summary:after{content:'−'}
 details p{margin-top:16px}
 @media(max-width:720px){.intro{display:block;padding:56px 0 32px}h1{margin-bottom:24px}nav{gap:15px}canvas{object-fit:cover;height:240px;object-position:65%}section{margin:48px 0}}
+footer{flex-wrap:wrap;gap:12px 24px}
+footer nav{flex:1 0 100%;flex-wrap:wrap;justify-content:flex-start;gap:0 28px}
+footer nav a{padding:10px 0;font:22px/1.2 Georgia,serif}
+footer nav a::after{content:" ↗";font:14px Arial;color:#bd3e1b}
